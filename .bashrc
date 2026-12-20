@@ -13,6 +13,9 @@ export VISUAL="nvim"
 export EDITOR="nvim"
 
 
+export HISTCONTROL=ignoreboth:erasedups
+
+
 export FZF_DEFAULT_OPTS='--tmux center,70%,70% --layout reverse --border top'
 
 export FZF_DEFAULT_COMMAND='fd --type file'
